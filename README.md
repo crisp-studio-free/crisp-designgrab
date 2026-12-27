@@ -11,6 +11,7 @@ Version 1.0.0 · CS Crisp Studio
 - **Live demo (3 real captures, every export generated in your browser):** https://crisp-studio-hub.pages.dev/crisp-designgrab/demo/
 - **Pro — US$29 one-time, lifetime, up to 5 devices:** https://buy.polar.sh/polar_cl_2neRapJaSD0Zd4l7Qfqvd1fHMmhfGn99Wdqkv12GpOh
 - **Store:** https://crisp-studio-hub.pages.dev/
+- **Official MCP Registry:** `io.github.crisp-studio-free/crisp-designgrab` (metadata listing — the MCP server bundle ships in the Pro package)
 - **Support:** a27685608@gmail.com
 
 ![Crisp DesignGrab live demo — three captured sample pages](assets/demo-desktop.png)
