@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crisp-designgrab": {
+      "command": "node",
+      "args": ["/absolute/path/to/crisp-designgrab/mcp/server.mjs"]
+    }
+  }
+}

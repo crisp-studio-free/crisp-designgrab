@@ -1,0 +1,736 @@
+{
+  "$description": "Design tokens captured from samples/northwind-analytics.html by Crisp DesignGrab v1.0.0",
+  "$extensions": {
+    "dev.crispstudio.designgrab": {
+      "format": "crisp-designgrab/system@1",
+      "generator": "crisp-designgrab",
+      "generatorVersion": "1.0.0",
+      "slug": "northwind-analytics",
+      "name": "Northwind Analytics",
+      "source": {
+        "url": "samples/northwind-analytics.html",
+        "title": "Northwind Analytics",
+        "host": "samples",
+        "capturedAt": "2026-12-27T01:47:03.234Z",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "stats": {
+        "colors": 13,
+        "distinctColors": 13,
+        "cssVariables": 29,
+        "fontFamilies": 2,
+        "fontSizes": 9,
+        "textStyles": 12,
+        "spacingValues": 11,
+        "radii": 4,
+        "shadows": 1,
+        "componentKinds": 7,
+        "componentVariants": 16,
+        "contrastPairs": 11,
+        "contrastFailing": 3
+      },
+      "cssVariables": [
+        {
+          "name": "--nw-text-muted",
+          "value": "#5b6474",
+          "group": "color",
+          "uses": 10
+        },
+        {
+          "name": "--nw-border",
+          "value": "#dfe3ea",
+          "group": "color",
+          "uses": 8
+        },
+        {
+          "name": "--nw-text",
+          "value": "#14181f",
+          "group": "color",
+          "uses": 8
+        },
+        {
+          "name": "--nw-surface",
+          "value": "#ffffff",
+          "group": "color",
+          "uses": 6
+        },
+        {
+          "name": "--nw-brand",
+          "value": "#3f55d9",
+          "group": "color",
+          "uses": 5
+        },
+        {
+          "name": "--nw-text-subtle",
+          "value": "#9aa1b2",
+          "group": "color",
+          "uses": 4
+        },
+        {
+          "name": "--nw-surface-2",
+          "value": "#f1f3f7",
+          "group": "color",
+          "uses": 3
+        },
+        {
+          "name": "--nw-bg",
+          "value": "#f7f8fa",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--nw-border-strong",
+          "value": "#c6ccd8",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--nw-shadow-card",
+          "value": "0 1px 2px rgba(20, 24, 31, 0.06), 0 8px 24px rgba(20, 24, 31, 0.06)",
+          "group": "shadow",
+          "uses": 2
+        },
+        {
+          "name": "--nw-success",
+          "value": "#1f8a55",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--nw-success-soft",
+          "value": "#e3f4ea",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--nw-danger",
+          "value": "#c0392f",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--nw-danger-soft",
+          "value": "#fbe7e5",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--nw-font-mono",
+          "value": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+          "group": "typography",
+          "uses": 1
+        },
+        {
+          "name": "--nw-font-sans",
+          "value": "\"Inter\", \"Helvetica Neue\", Arial, sans-serif",
+          "group": "typography",
+          "uses": 1
+        },
+        {
+          "name": "--nw-on-brand",
+          "value": "#f7f8fa",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--nw-warning",
+          "value": "#9a6412",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--nw-warning-soft",
+          "value": "#fbf0dc",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--nw-brand-hover",
+          "value": "#3346b8",
+          "group": "color",
+          "uses": 0
+        },
+        {
+          "name": "--nw-radius-lg",
+          "value": "14px",
+          "group": "radius",
+          "uses": 0
+        },
+        {
+          "name": "--nw-radius-md",
+          "value": "10px",
+          "group": "radius",
+          "uses": 0
+        },
+        {
+          "name": "--nw-radius-sm",
+          "value": "8px",
+          "group": "radius",
+          "uses": 0
+        },
+        {
+          "name": "--nw-space-1",
+          "value": "4px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--nw-space-2",
+          "value": "8px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--nw-space-3",
+          "value": "12px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--nw-space-4",
+          "value": "16px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--nw-space-6",
+          "value": "24px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--nw-space-8",
+          "value": "32px",
+          "group": "spacing",
+          "uses": 0
+        }
+      ]
+    }
+  },
+  "color": {
+    "$type": "color",
+    "background": {
+      "canvas": {
+        "$value": "#f7f8fa",
+        "$description": "100001 background samples"
+      },
+      "surface": {
+        "$value": "#ffffff",
+        "$description": "13 background samples"
+      },
+      "elevated": {
+        "$value": "#f1f3f7",
+        "$description": "4 background samples"
+      },
+      "subtle": {
+        "$value": "#e3f4ea",
+        "$description": "4 background samples"
+      },
+      "muted": {
+        "$value": "#fbf0dc",
+        "$description": "2 background samples"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "#14181f",
+        "$description": "100041 text samples · 16.75:1 on #f7f8fa (AAA)"
+      },
+      "secondary": {
+        "$value": "#5b6474",
+        "$description": "29 text samples · 5.61:1 on #f7f8fa (AA)"
+      },
+      "muted": {
+        "$value": "#9aa1b2",
+        "$description": "5 text samples · 2.44:1 on #f7f8fa (Fail)"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "#dfe3ea",
+        "$description": "17 border samples"
+      },
+      "subtle": {
+        "$value": "#c6ccd8",
+        "$description": "8 border samples"
+      }
+    },
+    "brand": {
+      "primary": {
+        "$value": "#3f55d9",
+        "$description": "accent · 11 samples · 5.98:1 on white · 3.51:1 on black"
+      }
+    },
+    "status": {
+      "success": {
+        "$value": "#1f8a55",
+        "$description": "status · 4 samples · 4.35:1 on white · 4.82:1 on black"
+      },
+      "warning": {
+        "$value": "#9a6412",
+        "$description": "status · 2 samples · 4.99:1 on white · 4.21:1 on black"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": {
+        "$value": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "$description": "sans family · 81 text samples"
+      },
+      "mono": {
+        "$value": [
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Consolas",
+          "monospace"
+        ],
+        "$description": "mono family · 4 text samples"
+      }
+    }
+  },
+  "fontWeight": {
+    "$type": "fontWeight",
+    "regular": {
+      "$value": 400,
+      "$description": "36 text samples"
+    },
+    "medium": {
+      "$value": 500,
+      "$description": "8 text samples"
+    },
+    "semibold": {
+      "$value": 600,
+      "$description": "31 text samples"
+    },
+    "bold": {
+      "$value": 700,
+      "$description": "10 text samples"
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "display": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 32,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.6,
+          "unit": "px"
+        },
+        "lineHeight": 1.188
+      },
+      "$description": "h1 · 700 · line-height 1.188 · 1 samples"
+    },
+    "heading-1": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 28,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.5,
+          "unit": "px"
+        },
+        "lineHeight": 1.214
+      },
+      "$description": "div · 700 · line-height 1.214 · 4 samples"
+    },
+    "heading-2": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 20,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.2,
+          "unit": "px"
+        },
+        "lineHeight": 1.4
+      },
+      "$description": "h2 · 700 · line-height 1.4 · 3 samples"
+    },
+    "label-2": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 15,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.467
+      },
+      "$description": "h3 · 600 · line-height 1.467 · 4 samples"
+    },
+    "label": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.429
+      },
+      "$description": "button · 600 · line-height 1.429 · 5 samples"
+    },
+    "body-medium": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$description": "a · 500 · line-height 1.5 · 8 samples"
+    },
+    "body": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$description": "td · 400 · line-height 1.5 · 19 samples"
+    },
+    "body-strong": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$description": "div · 600 · line-height 1.5 · 9 samples"
+    },
+    "body-alt": {
+      "$value": {
+        "fontFamily": [
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Consolas",
+          "monospace"
+        ],
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$description": "td · 400 · line-height 1.5 · 4 samples"
+    },
+    "body-alt-2": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$description": "a · 400 · line-height 1.5 · 4 samples"
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$description": "span · 600 · line-height 1.5 · 13 samples"
+    },
+    "caption-2": {
+      "$value": {
+        "fontFamily": [
+          "Inter",
+          "Helvetica Neue",
+          "Arial",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.5
+      },
+      "$description": "p · 400 · line-height 1.5 · 8 samples"
+    }
+  },
+  "spacing": {
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "8 uses · margin/gap"
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "33 uses · padding/margin/gap"
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "118 uses · padding/margin/gap"
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "16 uses · padding/gap"
+    },
+    "5": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "30 uses · padding/gap"
+    },
+    "6": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "11 uses · padding/margin/gap"
+    },
+    "8": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "8 uses · padding"
+    },
+    "$type": "dimension",
+    "1-5": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$description": "11 uses · margin/gap"
+    },
+    "2-5": {
+      "$value": {
+        "value": 10,
+        "unit": "px"
+      },
+      "$description": "28 uses · padding/gap"
+    },
+    "3-5": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      },
+      "$description": "3 uses · margin"
+    },
+    "3-75": {
+      "$value": {
+        "value": 15,
+        "unit": "px"
+      },
+      "$description": "2 uses · margin"
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "sm": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "8px · 52 uses"
+    },
+    "md": {
+      "$value": {
+        "value": 10,
+        "unit": "px"
+      },
+      "$description": "10px · 28 uses"
+    },
+    "lg": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      },
+      "$description": "14px · 28 uses"
+    },
+    "full": {
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
+      "$description": "9999px · 32 uses"
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "card": {
+      "$value": [
+        {
+          "color": "#14181f0f",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 1,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 2,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "inset": false
+        },
+        {
+          "color": "#14181f0f",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 8,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 24,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "inset": false
+        }
+      ],
+      "$description": "7 uses"
+    }
+  }
+}

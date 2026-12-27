@@ -1,0 +1,92 @@
+/* Crisp DesignGrab — Tailwind CSS v4 theme
+ * Design system: Northwind Analytics — samples/northwind-analytics.html
+ * Captured 2026-12-27T01:47:03.234Z with Crisp DesignGrab v1.0.0
+ */
+
+@import "tailwindcss";
+
+@theme {
+  /* Color */
+  --color-bg-canvas: #f7f8fa; /* 100001 background samples */
+  --color-bg-surface: #ffffff; /* 13 background samples */
+  --color-bg-elevated: #f1f3f7; /* 4 background samples */
+  --color-bg-subtle: #e3f4ea; /* 4 background samples */
+  --color-bg-muted: #fbf0dc; /* 2 background samples */
+  --color-text-primary: #14181f; /* 100041 text samples · 16.75:1 on #f7f8fa (AAA) */
+  --color-text-secondary: #5b6474; /* 29 text samples · 5.61:1 on #f7f8fa (AA) */
+  --color-text-muted: #9aa1b2; /* 5 text samples · 2.44:1 on #f7f8fa (Fail) */
+  --color-border-default: #dfe3ea; /* 17 border samples */
+  --color-border-subtle: #c6ccd8; /* 8 border samples */
+  --color-brand-primary: #3f55d9; /* accent · 11 samples · 5.98:1 on white · 3.51:1 on black */
+  --color-success: #1f8a55; /* status · 4 samples · 4.35:1 on white · 4.82:1 on black */
+  --color-warning: #9a6412; /* status · 2 samples · 4.99:1 on white · 4.21:1 on black */
+
+  /* Typography */
+  --font-sans: Inter, "Helvetica Neue", Arial, sans-serif; /* 81 text samples */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; /* 4 text samples */
+  --font-weight-regular: 400; /* 36 samples */
+  --font-weight-medium: 500; /* 8 samples */
+  --font-weight-semibold: 600; /* 31 samples */
+  --font-weight-bold: 700; /* 10 samples */
+  --text-display: 2rem; /* 32px · h1 */
+  --text-display--line-height: 1.188;
+  --text-display--font-weight: 700;
+  --text-display--letter-spacing: -0.0187em;
+  --text-heading-1: 1.75rem; /* 28px · div */
+  --text-heading-1--line-height: 1.214;
+  --text-heading-1--font-weight: 700;
+  --text-heading-1--letter-spacing: -0.0179em;
+  --text-heading-2: 1.25rem; /* 20px · h2 */
+  --text-heading-2--line-height: 1.4;
+  --text-heading-2--font-weight: 700;
+  --text-heading-2--letter-spacing: -0.01em;
+  --text-label-2: 0.9375rem; /* 15px · h3 */
+  --text-label-2--line-height: 1.467;
+  --text-label-2--font-weight: 600;
+  --text-label: 0.875rem; /* 14px · button */
+  --text-label--line-height: 1.429;
+  --text-label--font-weight: 600;
+  --text-body-medium: 0.875rem; /* 14px · a */
+  --text-body-medium--line-height: 1.5;
+  --text-body-medium--font-weight: 500;
+  --text-body: 0.875rem; /* 14px · td */
+  --text-body--line-height: 1.5;
+  --text-body--font-weight: 400;
+  --text-body-strong: 0.8125rem; /* 13px · div */
+  --text-body-strong--line-height: 1.5;
+  --text-body-strong--font-weight: 600;
+  --text-body-alt: 0.8125rem; /* 13px · td */
+  --text-body-alt--line-height: 1.5;
+  --text-body-alt--font-weight: 400;
+  --text-body-alt-2: 0.8125rem; /* 13px · a */
+  --text-body-alt-2--line-height: 1.5;
+  --text-body-alt-2--font-weight: 400;
+  --text-caption: 0.75rem; /* 12px · span */
+  --text-caption--line-height: 1.5;
+  --text-caption--font-weight: 600;
+  --text-caption-2: 0.75rem; /* 12px · p */
+  --text-caption-2--line-height: 1.5;
+  --text-caption-2--font-weight: 400;
+
+  /* Spacing */
+  --spacing-1: 0.25rem; /* 4px · 8 uses · margin/gap */
+  --spacing-1-5: 0.375rem; /* 6px · 11 uses · margin/gap */
+  --spacing-2: 0.5rem; /* 8px · 33 uses · padding/margin/gap */
+  --spacing-2-5: 0.625rem; /* 10px · 28 uses · padding/gap */
+  --spacing-3: 0.75rem; /* 12px · 118 uses · padding/margin/gap */
+  --spacing-3-5: 0.875rem; /* 14px · 3 uses · margin */
+  --spacing-3-75: 0.9375rem; /* 15px · 2 uses · margin */
+  --spacing-4: 1rem; /* 16px · 16 uses · padding/gap */
+  --spacing-5: 1.25rem; /* 20px · 30 uses · padding/gap */
+  --spacing-6: 1.5rem; /* 24px · 11 uses · padding/margin/gap */
+  --spacing-8: 2rem; /* 32px · 8 uses · padding */
+
+  /* Radius */
+  --radius-sm: 0.5rem; /* 8px · 52 uses */
+  --radius-md: 0.625rem; /* 10px · 28 uses */
+  --radius-lg: 0.875rem; /* 14px · 28 uses */
+  --radius-full: 9999px; /* 9999px · 32 uses */
+
+  /* Shadow */
+  --shadow-card: 0px 1px 2px 0px rgba(20, 24, 31, 0.06), 0px 8px 24px 0px rgba(20, 24, 31, 0.06); /* 7 uses */
+}

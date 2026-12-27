@@ -1,0 +1,824 @@
+{
+  "$description": "Design tokens captured from samples/aperture-docs.html by Crisp DesignGrab v1.0.0",
+  "$extensions": {
+    "dev.crispstudio.designgrab": {
+      "format": "crisp-designgrab/system@1",
+      "generator": "crisp-designgrab",
+      "generatorVersion": "1.0.0",
+      "slug": "aperture-docs",
+      "name": "Aperture Docs",
+      "source": {
+        "url": "samples/aperture-docs.html",
+        "title": "Aperture Docs",
+        "host": "samples",
+        "capturedAt": "2026-12-27T01:47:03.307Z",
+        "viewport": {
+          "width": 1440,
+          "height": 900
+        }
+      },
+      "stats": {
+        "colors": 18,
+        "distinctColors": 18,
+        "cssVariables": 28,
+        "fontFamilies": 2,
+        "fontSizes": 11,
+        "textStyles": 12,
+        "spacingValues": 19,
+        "radii": 6,
+        "shadows": 1,
+        "componentKinds": 7,
+        "componentVariants": 13,
+        "contrastPairs": 18,
+        "contrastFailing": 2
+      },
+      "cssVariables": [
+        {
+          "name": "--ap-border",
+          "value": "#2a323d",
+          "group": "color",
+          "uses": 12
+        },
+        {
+          "name": "--ap-text-muted",
+          "value": "#9aa4b2",
+          "group": "color",
+          "uses": 12
+        },
+        {
+          "name": "--ap-text",
+          "value": "#e6edf3",
+          "group": "color",
+          "uses": 10
+        },
+        {
+          "name": "--ap-text-subtle",
+          "value": "#6e7887",
+          "group": "color",
+          "uses": 8
+        },
+        {
+          "name": "--ap-accent",
+          "value": "#2bb6a3",
+          "group": "color",
+          "uses": 5
+        },
+        {
+          "name": "--ap-surface-2",
+          "value": "#1c232d",
+          "group": "color",
+          "uses": 4
+        },
+        {
+          "name": "--ap-accent-strong",
+          "value": "#3fd0bb",
+          "group": "color",
+          "uses": 3
+        },
+        {
+          "name": "--ap-font-mono",
+          "value": "ui-monospace, \"SFMono-Regular\", Menlo, Consolas, monospace",
+          "group": "typography",
+          "uses": 3
+        },
+        {
+          "name": "--ap-surface",
+          "value": "#151b23",
+          "group": "color",
+          "uses": 3
+        },
+        {
+          "name": "--ap-accent-soft",
+          "value": "#12332f",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--ap-bg",
+          "value": "#0d1117",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--ap-border-strong",
+          "value": "#3a4452",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--ap-warning",
+          "value": "#e0b25c",
+          "group": "color",
+          "uses": 2
+        },
+        {
+          "name": "--ap-code-bg",
+          "value": "#0a0e13",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--ap-font-sans",
+          "value": "ui-sans-serif, system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+          "group": "typography",
+          "uses": 1
+        },
+        {
+          "name": "--ap-on-accent",
+          "value": "#06211d",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--ap-shadow-pop",
+          "value": "0 12px 32px rgba(0, 0, 0, 0.45)",
+          "group": "shadow",
+          "uses": 1
+        },
+        {
+          "name": "--ap-warning-soft",
+          "value": "#33290f",
+          "group": "color",
+          "uses": 1
+        },
+        {
+          "name": "--ap-radius-lg",
+          "value": "14px",
+          "group": "radius",
+          "uses": 0
+        },
+        {
+          "name": "--ap-radius-md",
+          "value": "10px",
+          "group": "radius",
+          "uses": 0
+        },
+        {
+          "name": "--ap-radius-sm",
+          "value": "6px",
+          "group": "radius",
+          "uses": 0
+        },
+        {
+          "name": "--ap-space-1",
+          "value": "4px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--ap-space-2",
+          "value": "8px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--ap-space-3",
+          "value": "12px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--ap-space-4",
+          "value": "16px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--ap-space-5",
+          "value": "20px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--ap-space-6",
+          "value": "24px",
+          "group": "spacing",
+          "uses": 0
+        },
+        {
+          "name": "--ap-surface-3",
+          "value": "#232c38",
+          "group": "color",
+          "uses": 0
+        }
+      ]
+    }
+  },
+  "color": {
+    "$type": "color",
+    "background": {
+      "canvas": {
+        "$value": "#0d1117",
+        "$description": "100001 background samples"
+      },
+      "surface": {
+        "$value": "#1c232d",
+        "$description": "10 background samples"
+      },
+      "elevated": {
+        "$value": "#151b23",
+        "$description": "5 background samples"
+      },
+      "subtle": {
+        "$value": "#12332f",
+        "$description": "2 background samples"
+      },
+      "muted": {
+        "$value": "#0a0e13",
+        "$description": "2 background samples"
+      },
+      "inverse": {
+        "$value": "#33290f",
+        "$description": "1 background sample"
+      }
+    },
+    "text": {
+      "primary": {
+        "$value": "#e6edf3",
+        "$description": "100020 text samples · 16.02:1 on #0d1117 (AAA)"
+      },
+      "secondary": {
+        "$value": "#9aa4b2",
+        "$description": "38 text samples · 7.5:1 on #0d1117 (AAA)"
+      },
+      "muted": {
+        "$value": "#6e7887",
+        "$description": "15 text samples · 4.24:1 on #0d1117 (Fail)"
+      },
+      "subtle": {
+        "$value": "#d5e2ea",
+        "$description": "6 text samples · 14.32:1 on #0d1117 (AAA)"
+      },
+      "accent": {
+        "$value": "#06211d",
+        "$description": "1 text sample · 1.12:1 on #0d1117 (Fail)"
+      }
+    },
+    "border": {
+      "default": {
+        "$value": "#2a323d",
+        "$description": "28 border samples"
+      },
+      "subtle": {
+        "$value": "#3a4452",
+        "$description": "4 border samples"
+      }
+    },
+    "brand": {
+      "primary": {
+        "$value": "#2bb6a3",
+        "$description": "accent · 8 samples · 2.52:1 on white · 8.32:1 on black"
+      },
+      "secondary": {
+        "$value": "#7fb4ff",
+        "$description": "accent · 6 samples · 2.13:1 on white · 9.87:1 on black"
+      },
+      "tertiary": {
+        "$value": "#8fd6a4",
+        "$description": "accent · 4 samples · 1.7:1 on white · 12.32:1 on black"
+      }
+    },
+    "status": {
+      "success": {
+        "$value": "#3fd0bb",
+        "$description": "status · 3 samples · 1.92:1 on white · 10.95:1 on black"
+      },
+      "warning": {
+        "$value": "#e0b25c",
+        "$description": "status · 2 samples · 1.96:1 on white · 10.69:1 on black"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "$type": "fontFamily",
+      "sans": {
+        "$value": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "$description": "sans family · 77 text samples"
+      },
+      "mono": {
+        "$value": [
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Consolas",
+          "monospace"
+        ],
+        "$description": "mono family · 20 text samples"
+      }
+    }
+  },
+  "fontWeight": {
+    "$type": "fontWeight",
+    "regular": {
+      "$value": 400,
+      "$description": "70 text samples"
+    },
+    "medium": {
+      "$value": 500,
+      "$description": "4 text samples"
+    },
+    "semibold": {
+      "$value": 600,
+      "$description": "12 text samples"
+    },
+    "bold": {
+      "$value": 700,
+      "$description": "11 text samples"
+    }
+  },
+  "typography": {
+    "$type": "typography",
+    "display": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 36,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.8,
+          "unit": "px"
+        },
+        "lineHeight": 1.167
+      },
+      "$description": "h1 · 700 · line-height 1.167 · 1 samples"
+    },
+    "heading-1": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 22,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": -0.3,
+          "unit": "px"
+        },
+        "lineHeight": 1.364
+      },
+      "$description": "h2 · 700 · line-height 1.364 · 3 samples"
+    },
+    "heading-2": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 17,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "p · 400 · line-height 1.6 · 1 samples"
+    },
+    "heading-3": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 15,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "p · 400 · line-height 1.6 · 6 samples"
+    },
+    "body-medium": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "fontWeight": 500,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "a · 500 · line-height 1.6 · 4 samples"
+    },
+    "body-alt": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 14,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "td · 400 · line-height 1.6 · 14 samples"
+    },
+    "body-alt-2": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 13.5,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "a · 400 · line-height 1.6 · 14 samples"
+    },
+    "body": {
+      "$value": {
+        "fontFamily": [
+          "ui-monospace",
+          "SFMono-Regular",
+          "Menlo",
+          "Consolas",
+          "monospace"
+        ],
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "span · 400 · line-height 1.6 · 18 samples"
+    },
+    "body-alt-4": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 13,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "a · 400 · line-height 1.6 · 4 samples"
+    },
+    "body-alt-3": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 12.5,
+          "unit": "px"
+        },
+        "fontWeight": 400,
+        "letterSpacing": {
+          "value": 0,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "span · 400 · line-height 1.6 · 11 samples"
+    },
+    "body-strong": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 12,
+          "unit": "px"
+        },
+        "fontWeight": 600,
+        "letterSpacing": {
+          "value": 0.48,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "th · 600 · line-height 1.6 · 4 samples"
+    },
+    "caption": {
+      "$value": {
+        "fontFamily": [
+          "ui-sans-serif",
+          "system-ui",
+          "-apple-system",
+          "Segoe UI",
+          "Roboto",
+          "sans-serif"
+        ],
+        "fontSize": {
+          "value": 11,
+          "unit": "px"
+        },
+        "fontWeight": 700,
+        "letterSpacing": {
+          "value": 0.88,
+          "unit": "px"
+        },
+        "lineHeight": 1.6
+      },
+      "$description": "p · 700 · line-height 1.6 · 4 samples"
+    }
+  },
+  "spacing": {
+    "1": {
+      "$value": {
+        "value": 4,
+        "unit": "px"
+      },
+      "$description": "6 uses · padding"
+    },
+    "2": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "9 uses · padding/margin/gap"
+    },
+    "3": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "54 uses · padding/margin/gap"
+    },
+    "4": {
+      "$value": {
+        "value": 16,
+        "unit": "px"
+      },
+      "$description": "23 uses · padding/margin"
+    },
+    "5": {
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      },
+      "$description": "5 uses · padding/margin/gap"
+    },
+    "6": {
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$description": "9 uses · padding/margin"
+    },
+    "8": {
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      },
+      "$description": "6 uses · padding/margin"
+    },
+    "9": {
+      "$value": {
+        "value": 36,
+        "unit": "px"
+      },
+      "$description": "1 uses · margin"
+    },
+    "10": {
+      "$value": {
+        "value": 40,
+        "unit": "px"
+      },
+      "$description": "4 uses · padding"
+    },
+    "16": {
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      },
+      "$description": "1 uses · padding"
+    },
+    "$type": "dimension",
+    "0-25": {
+      "$value": {
+        "value": 1,
+        "unit": "px"
+      },
+      "$description": "8 uses · padding"
+    },
+    "0-5": {
+      "$value": {
+        "value": 2,
+        "unit": "px"
+      },
+      "$description": "10 uses · margin/gap"
+    },
+    "1-25": {
+      "$value": {
+        "value": 5,
+        "unit": "px"
+      },
+      "$description": "8 uses · padding"
+    },
+    "1-5": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$description": "11 uses · margin/gap"
+    },
+    "2-25": {
+      "$value": {
+        "value": 9,
+        "unit": "px"
+      },
+      "$description": "8 uses · padding"
+    },
+    "2-5": {
+      "$value": {
+        "value": 10,
+        "unit": "px"
+      },
+      "$description": "62 uses · padding/margin/gap"
+    },
+    "3-5": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      },
+      "$description": "14 uses · padding/gap"
+    },
+    "4-5": {
+      "$value": {
+        "value": 18,
+        "unit": "px"
+      },
+      "$description": "10 uses · padding/gap"
+    },
+    "8-5": {
+      "$value": {
+        "value": 34,
+        "unit": "px"
+      },
+      "$description": "1 uses · padding"
+    }
+  },
+  "radius": {
+    "$type": "dimension",
+    "xs": {
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      },
+      "$description": "6px · 84 uses"
+    },
+    "sm": {
+      "$value": {
+        "value": 8,
+        "unit": "px"
+      },
+      "$description": "8px · 16 uses"
+    },
+    "md": {
+      "$value": {
+        "value": 10,
+        "unit": "px"
+      },
+      "$description": "10px · 16 uses"
+    },
+    "lg": {
+      "$value": {
+        "value": 12,
+        "unit": "px"
+      },
+      "$description": "12px · 8 uses"
+    },
+    "xl": {
+      "$value": {
+        "value": 14,
+        "unit": "px"
+      },
+      "$description": "14px · 8 uses"
+    },
+    "full": {
+      "$value": {
+        "value": 9999,
+        "unit": "px"
+      },
+      "$description": "9999px · 12 uses"
+    }
+  },
+  "shadow": {
+    "$type": "shadow",
+    "card": {
+      "$value": [
+        {
+          "color": "#00000073",
+          "offsetX": {
+            "value": 0,
+            "unit": "px"
+          },
+          "offsetY": {
+            "value": 12,
+            "unit": "px"
+          },
+          "blur": {
+            "value": 32,
+            "unit": "px"
+          },
+          "spread": {
+            "value": 0,
+            "unit": "px"
+          },
+          "inset": false
+        }
+      ],
+      "$description": "2 uses"
+    }
+  }
+}

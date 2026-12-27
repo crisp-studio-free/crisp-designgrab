@@ -1,0 +1,40 @@
+Crisp DesignGrab — License
+Copyright (c) 2026 CS Crisp Studio. All rights reserved.
+
+The free tier of the Chrome extension — reading a page's colors, typography and CSS
+custom properties, plus copying CSS variables and the basic AI prompt — may be used
+for personal and commercial projects free of charge.
+
+The Pro features — spacing / radius / shadow tokens, component recipes, the DTCG
+tokens.json, Tailwind v4 @theme and DESIGN.md exports, the Claude / Cursor / Lovable /
+v0 prompts, "Save design system for MCP" and the local MCP server — require a Pro
+license (one-time purchase, US$29):
+
+1. Grant. A Pro license grants you a non-exclusive, non-transferable, lifetime
+   license to use Crisp DesignGrab (Chrome extension, local MCP server and bundled
+   sample pages) in unlimited personal and commercial projects. One license key
+   covers up to five (5) devices; activations can be released at any time in the
+   Polar customer portal.
+
+2. Your captures stay yours. Design tokens, snapshots and exports you create from
+   pages you capture belong to you; this license places no claim on them and does
+   not grant you any rights to the third-party pages you inspect — respect their
+   terms of use.
+
+3. Restrictions. You may not sell, resell, sublicense, redistribute or publish the
+   Pro extension files, the MCP bundle or the ZIP as a design-system extractor,
+   template, starter kit or similar product, whether paid or free. You may not
+   share license keys.
+
+4. Ownership. CS Crisp Studio retains all copyright and intellectual property
+   rights in the Pro software. No trademark rights are granted.
+
+5. Warranty. The software is provided "as is", without warranty of any kind,
+   express or implied, including but not limited to the warranties of
+   merchantability, fitness for a particular purpose and non-infringement.
+
+6. Refunds. Requests within 14 days of purchase are handled at the support
+   address below.
+
+Support: a27685608@gmail.com
+Store: https://crisp-studio-hub.pages.dev/
